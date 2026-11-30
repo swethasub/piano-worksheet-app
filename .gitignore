@@ -1,0 +1,17 @@
+# Secrets: never commit
+.env
+
+# Local virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated data
+knowledge/index.json
+worksheets/**/*.txt
+
+# macOS noise
+.DS_Store
+

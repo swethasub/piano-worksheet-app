@@ -1,0 +1,8 @@
+flask
+flask-cors
+langchain
+langchain-openai
+python-dotenv
+openai
+psycopg[binary]
+pgvector
